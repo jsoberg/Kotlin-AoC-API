@@ -1,0 +1,15 @@
+# Publishes new version to Jitpack when released
+name: "Publish to Jitpack"
+
+on:
+  release:
+    types: [ published ]
+
+jobs:
+  publish-to-jitpack:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Publish to Jitpack
+        uses: badasintended/autojitpack@v1
+        with:
+          version: ${{ github.event.release.tag_name }}
