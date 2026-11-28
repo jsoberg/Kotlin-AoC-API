@@ -9,7 +9,7 @@ This can be added to a [Kotlin Advent of Code template repository](https://githu
 
 ```kts
 dependencies {
-    implementation("com.github.jsoberg:Kotlin-AoC-API:1.0")
+    implementation("com.github.jsoberg:Kotlin-AoC-API:2026.1")
 }
 ```
 
