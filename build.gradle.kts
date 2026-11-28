@@ -16,6 +16,7 @@ dependencies {
     implementation(libs.ktor.client.core)
     implementation(libs.ktor.client.okhttp)
 
+    testRuntimeOnly(libs.test.junitPlatformLauncher)
     testImplementation(libs.test.assertk)
     testImplementation(libs.test.junitJupiter)
     testImplementation(libs.test.kotlin.coroutines)
